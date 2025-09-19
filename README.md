@@ -15,8 +15,7 @@ Permite gestionar empresas con sus sucursales y consultar los precios de artícu
 
 ## 📥 Clonar el proyecto
 
-Abrí una terminal y ejecutá:
+Abrir la terminal de IntelliJ IDEA y ejecutar el siguiente comando:
 
-```bash
-git clone https://github.com//Proyecto-Traza.git
-cd Proyecto-Traza
+git clone https://github.com/aleeccortes/Traza1-Traza2.git
+
